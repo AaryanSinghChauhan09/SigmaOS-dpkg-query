@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-dpkg-query"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)"
+upstream = []
+
+[contract]
+provides = ["dpkg-query", "sigmaos-dpkg-query"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Multi-Arch same-arch instance selection, --control-path/--control-show, divert --test semantics vs real dpkg-query"

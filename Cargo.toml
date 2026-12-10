@@ -1,0 +1,17 @@
+[package]
+name = "sigmaos-dpkg-query"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "dpkg-query(1)-compatible package database query tool"
+
+[lib]
+name = "sigmaos_dpkg_query"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-dpkg-query"
+path = "src/main.rs"
+
+[dev-dependencies]
+tempfile = "3"
