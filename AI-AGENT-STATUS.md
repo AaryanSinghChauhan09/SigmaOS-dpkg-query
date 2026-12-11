@@ -12,7 +12,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 0
 - **Last commit:** feat: SigmaOS-dpkg-query — dpkg-query(1)-compatible database queries (2026-12-10)
-- **Working tree:** clean
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
