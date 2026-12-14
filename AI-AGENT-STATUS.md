@@ -10,9 +10,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)
 - **Implementation:** Rust crate — 2 source file(s), ~819 LOC
 - **Language:** rust · **Maturity:** Implemented
-- **Tests:** `tests/` present · **CI workflows:** 0
-- **Last commit:** feat: SigmaOS-dpkg-query — dpkg-query(1)-compatible database queries (2026-12-10)
-- **Working tree:** 2 uncommitted change(s)
+- **Tests:** `tests/` present · **CI workflows:** 1
+- **Last commit:** docs: add current working and connection status (2026-12-12)
+- **Working tree:** clean
 
 ## Connection status
 
