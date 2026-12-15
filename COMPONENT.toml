@@ -12,5 +12,5 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "cargo test"
-next_milestone = "Multi-Arch same-arch instance selection, --control-path/--control-show, divert --test semantics vs real dpkg-query"
+test_evidence = "cargo test (4 unit + 10 AAA); differential sweep 496/504 vs dpkg-query 1.22.6ubuntu6.6 — sole diffs are intentional --version branding"
+next_milestone = "perl pkg-hash iteration-order edge cases in -S warnings; FIEMAP fallback on filesystems without extents"
