@@ -29,3 +29,7 @@ cargo fmt --check
   `-S/--search` glob-aware pathname ownership, `-L/--listfiles` with
   `diverted by <pkg> to:` annotations.
 - `--admindir` selects the database root (default `/var/lib/dpkg`).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-dpkg-query-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
