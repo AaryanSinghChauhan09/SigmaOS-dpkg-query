@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dpkg-query-maintenance
-description: Maintain SigmaOS-dpkg-query (system): dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)
+description: "Maintain SigmaOS-dpkg-query (system): dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)"
 ---
 
 # SigmaOS-dpkg-query Maintenance & Parity Skill
