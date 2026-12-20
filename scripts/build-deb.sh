@@ -57,7 +57,16 @@ install -m 644 debian/copyright \
     printf '  * Initial SigmaOS overlay packaging.\n\n'
     printf ' -- SigmaOS Contributors <sigmaos@users.noreply.github.com>  %s\n' \
         "$(date -u '+%a, %d %b %Y %H:%M:%S %z')"
-} | gzip -n > "${STAGE}/usr/share/doc/sigmaos-dpkg-query/changelog.Debian.gz"
+} | gzip -9n > "${STAGE}/usr/share/doc/sigmaos-dpkg-query/changelog.Debian.gz"
+
+# Strip ELF payloads — Debian ships stripped binaries (lintian
+# unstripped-binary-or-object); shell-script payloads are skipped.
+for f in "${STAGE}"/usr/bin/* "${STAGE}"/usr/sbin/* "${STAGE}"/usr/lib/*; do
+    [ -f "$f" ] || continue
+    if [ "$(head -c 4 "$f" 2>/dev/null | od -An -tx1 | tr -d ' \n')" = "7f454c46" ]; then
+        strip --strip-unneeded "$f"
+    fi
+done
 
 cat > "${STAGE}/DEBIAN/control" <<EOF
 Package: sigmaos-dpkg-query
@@ -66,7 +75,7 @@ Architecture: ${ARCH}
 Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
-Depends: dpkg, libc6
+Depends: libc6
 Description: SigmaOS dpkg-query-compatible package database query
  sigmaos-dpkg-query queries the dpkg package database for package
  status, file lists, ownership, and dependency information.
@@ -74,5 +83,5 @@ EOF
 
 mkdir -p "$OUT"
 DEB="${OUT}/sigmaos-dpkg-query_${DEB_VERSION}_${ARCH}.deb"
-dpkg-deb --build --root-owner-group "$STAGE" "$DEB" >/dev/null
+dpkg-deb --build -Zxz --root-owner-group "$STAGE" "$DEB" >/dev/null
 echo "$DEB"
