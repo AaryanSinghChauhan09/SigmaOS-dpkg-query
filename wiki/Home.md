@@ -1,6 +1,18 @@
-# SigmaOS-dpkg-query
-SigmaOS component. GPL-3.0-or-later. Rolling release.
-No unsafe code. AAA tests. No secrets in code.
+# SigmaOS-dpkg-query Wiki
+
+Welcome to the SigmaOS-dpkg-query documentation.
+
+dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L).
+
+## Pages
+
+- [dpkg-query_Wiki](dpkg-query_Wiki.md)
+
+## Quick links
+
+- [README](../README.md) — quick-start and usage
+- [COMPONENT.toml](../COMPONENT.toml) — SigmaOS component metadata
+- [STATUS.md](../STATUS.md) — component status and agent notes
 
 ## Debian-track readiness
 
