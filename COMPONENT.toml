@@ -7,7 +7,7 @@ description = "dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S
 upstream = []
 
 [contract]
-provides = ["dpkg-query", "sigmaos-dpkg-query"]
+provides = ["sigmaos-dpkg-query"]
 depends_on = []
 
 [maturity]
