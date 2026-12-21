@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~5481 LOC + 3 shell script(s), ~134 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(skill): fill maintenance status fields with verified parity state (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs(status): add generated What's-next block (maturity + milestone) (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -22,6 +22,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** dpkg-query, sigmaos-dpkg-query
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** perl pkg-hash iteration-order edge cases in -S warnings; FIEMAP fallback on filesystems without extents
+- **Test evidence:** cargo test (4 unit + 10 AAA); differential sweep 496/504 vs dpkg-query 1.22.6ubuntu6.6 — sole diffs are intentional --version branding
+- Declared next milestone: perl pkg-hash iteration-order edge cases in -S warnings; FIEMAP fallback on filesystems without extents
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
