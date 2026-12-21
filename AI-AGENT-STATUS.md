@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dpkg-query
 - **Description:** dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)
-- **Implementation:** Rust crate — 2 source file(s), ~5227 LOC
+- **Implementation:** Rust — 3 source file(s), ~5481 LOC + 3 shell script(s), ~134 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields with verified parity state (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
