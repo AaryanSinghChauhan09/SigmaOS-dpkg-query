@@ -50,3 +50,16 @@ systems:
 
 See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
 GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure defaults).
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** perl pkg-hash iteration-order edge cases in -S warnings; FIEMAP fallback on filesystems without extents
+- **Test evidence:** cargo test (4 unit + 10 AAA); differential sweep 496/504 vs dpkg-query 1.22.6ubuntu6.6 — sole diffs are intentional --version branding
+- Declared next milestone: perl pkg-hash iteration-order edge cases in -S warnings; FIEMAP fallback on filesystems without extents
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
