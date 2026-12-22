@@ -1,18 +1,48 @@
 # SigmaOS-dpkg-query
-SigmaOS component. License: GPL-3.0-or-later. Rolling release.
-## Build
-```sh
-cargo build && cargo test
-```
-## Packaging
 
-`scripts/build-deb.sh` builds the binary with cargo and packs it as
-`sigmaos-dpkg-query_<ver>_<arch>.deb` via `dpkg-deb` for the SigmaOS Debian
-overlay (`SigmaOS-pkgs-deb`, suite `trixie-sigmaos`). The binary
-installs as `sigmaos-dpkg-query` in the crate bin name already, so it cannot collide with the Debian `dpkg-query` package.
-`tests/build-deb.sh` verifies the package. Flags:
-`--debug`, `--output=DIR`, `--version=VER` (default `0.1.0-1` from
-`Cargo.toml`).
+> `dpkg-query(1)`-compatible package database query tool
+
+Queries the dpkg package database (`/var/lib/dpkg/status` +
+`/var/lib/dpkg/info`) with the familiar `dpkg-query` option surface:
+listing, show, search, and file listing.
+
+## Details
+
+- **Kind:** binary + library (`sigmaos-dpkg-query`)
+- **Language:** Rust
+- **Maturity:** Implemented — `cargo test` (4 unit + 10 AAA);
+  **differential sweep 496/504** vs `dpkg-query 1.22.6ubuntu6.6` — the sole
+  diffs are intentional `--version` branding
+- **License:** GPL-3.0-or-later
+
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Usage
+
+```sh
+sigmaos-dpkg-query -l [pattern]        # list packages
+sigmaos-dpkg-query -W pkg...           # show package fields
+sigmaos-dpkg-query -s pkg...           # status fields
+sigmaos-dpkg-query -S pattern          # search owning package
+sigmaos-dpkg-query -L pkg...           # list package files
+sigmaos-dpkg-query --admindir DIR --root DIR --no-pager
+sigmaos-dpkg-query --contents/--control-show/--control-path/--control-list
+sigmaos-dpkg-query --print-avail/--load-avail
+```
+
+## What's next
+
+Perl pkg-hash iteration-order edge cases in `-S` warnings; FIEMAP fallback
+on filesystems without extents — see `COMPONENT.toml`.
 
 ## See Also
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
+
+- [SigmaOS-dpkg-md5sums](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums)
+- [SigmaOS-dpkg-divert](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert)
