@@ -6,7 +6,7 @@ dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)
 
 SigmaOS-dpkg-query is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `dpkg-query` `sigmaos-dpkg-query`
+**Provides:** `sigmaos-dpkg-query`
 
 **Depends on:** (none)
 
