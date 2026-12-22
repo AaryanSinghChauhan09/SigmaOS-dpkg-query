@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  dpkg-query  sigmaos-dpkg-query
+- Provides:  `sigmaos-dpkg-query`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
