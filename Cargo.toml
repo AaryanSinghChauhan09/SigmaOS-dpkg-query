@@ -3,7 +3,7 @@ name = "sigmaos-dpkg-query"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "dpkg-query(1)-compatible package database query tool"
+description = "dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)"
 
 [lib]
 name = "sigmaos_dpkg_query"
