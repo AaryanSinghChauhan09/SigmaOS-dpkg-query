@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L)"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
