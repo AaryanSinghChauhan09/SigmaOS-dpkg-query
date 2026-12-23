@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-dpkg-query` code, tests, manifests, o
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "dpkg-query", "sigmaos-dpkg-query" |
+| **Provides** | "sigmaos-dpkg-query" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
