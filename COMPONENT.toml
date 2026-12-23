@@ -8,7 +8,7 @@ license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
-provides = ["sigmaos-dpkg-query"]
+provides = ["dpkg-query", "sigmaos-dpkg-query"]
 depends_on = []
 
 [maturity]
