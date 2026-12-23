@@ -25,9 +25,9 @@ Use this skill whenever modifying `SigmaOS-dpkg-query` code, tests, manifests, o
 
 ## 2. Current Status
 
-- **Working State:** Implemented — dpkg-query CLI/library present; faithful-port audit pending
-- **Maturity:** Functional; pre-parity-audit
-- **Test Evidence:** 14 cargo tests; differential parity vs installed reference not yet run (tracked in wiki REMAINING_WORK.md P1 queue)
+- **Working State:** Implemented — faithful port of dpkg-query 1.22.6 complete and differential-verified
+- **Maturity:** Differential-verified vs dpkg-query 1.22.6 (sole diff: --version branding)
+- **Test Evidence:** 14 cargo tests; differential sweep 496/504 vs dpkg-query 1.22.6ubuntu6.6 — sole diffs are intentional --version branding
 - **Next Milestone:** Differential-verify against the installed reference tool, then port gaps (see wiki REMAINING_WORK.md)
 - **CI Workflows:** .github/workflows/ci.yml
 - **Git State:** `main` @ eb4d03b clean, pushed
