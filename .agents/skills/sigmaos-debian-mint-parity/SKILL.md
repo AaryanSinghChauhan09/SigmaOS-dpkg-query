@@ -11,7 +11,7 @@ Apply this skill when aligning `SigmaOS-dpkg-query` (`Package Management & Distr
 
 - **Debian Benchmark:** Debian `trixie` `dpkg`, `apt` 3.0 EDSP, `deb822` `.sources` with `signed-by=`, `sbuild`, `lintian`, and `SOURCE_DATE_EPOCH`
 - **Linux Mint Benchmark:** Linux Mint `mintupdate` safety levels, `apt-mint` policy pinning, and `mintinstall` curated catalog UX
-- **Contract:** `provides`: `sigmaos-dpkg-query` · `depends_on`: none
+- **Contract:** `provides`: `dpkg-query`, `sigmaos-dpkg-query` · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
 
