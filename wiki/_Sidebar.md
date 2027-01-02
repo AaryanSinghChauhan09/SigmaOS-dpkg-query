@@ -1,6 +1,6 @@
 ## SigmaOS-dpkg-query
 
-- [Home](Home.md) — SigmaOS-dpkg-query Wiki
+- [Home](Home.md)
 - [dpkg-query_Wiki](dpkg-query_Wiki.md) — SigmaOS-dpkg-query Component Wiki
 
 ## Fleet

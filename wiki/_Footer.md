@@ -1,0 +1,1 @@
+**SigmaOS-dpkg-query** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
