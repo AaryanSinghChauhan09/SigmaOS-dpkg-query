@@ -1,6 +1,7 @@
 ## SigmaOS-dpkg-query
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-dpkg-query — Development Plan
 - [dpkg-query_Wiki](dpkg-query_Wiki.md) — SigmaOS-dpkg-query Component Wiki
 
 ## Fleet
